@@ -1,0 +1,7 @@
+# Ensure shell scripts use LF on checkout
+*.sh text eol=lf
+
+# Normalize text files
+* text=auto
+
+
